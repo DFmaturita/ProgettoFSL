@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dettaglio Progetto - Premium Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed-dim": "#cac6c4",
+                      "secondary-fixed": "#d3e4fe",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "surface-bright": "#fdf8f8",
+                      "surface-container": "#f1edec",
+                      "tertiary-fixed": "#e6e2df",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#e5e2e1",
+                      "inverse-surface": "#313030",
+                      "on-error": "#ffffff",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "surface": "#fdf8f8",
+                      "secondary-container": "#d0e1fb",
+                      "primary": "#000000",
+                      "on-surface": "#1c1b1b",
+                      "surface-dim": "#ddd9d8",
+                      "surface-main": "#FAFAFA",
+                      "inverse-primary": "#c8c6c5",
+                      "primary-container": "#1c1b1b",
+                      "surface-container-highest": "#e5e2e1",
+                      "primary-fixed": "#e5e2e1",
+                      "on-tertiary": "#ffffff",
+                      "on-background": "#1c1b1b",
+                      "on-secondary-container": "#54647a",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#484645",
+                      "surface-container-high": "#ebe7e6",
+                      "on-primary-fixed-variant": "#474746",
+                      "text-primary": "#1A1A1A",
+                      "on-tertiary-fixed": "#1c1b1a",
+                      "on-surface-variant": "#444748",
+                      "on-primary-container": "#858383",
+                      "border-subtle": "rgba(0, 0, 0, 0.05)",
+                      "outline-variant": "#c4c7c7",
+                      "background": "#fdf8f8",
+                      "tertiary": "#000000",
+                      "text-secondary": "#64748B",
+                      "tertiary-container": "#1c1b1a",
+                      "secondary": "#505f76",
+                      "on-tertiary-container": "#868382",
+                      "surface-container-low": "#f7f3f2",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#5f5e5e",
+                      "outline": "#747878",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#f4f0ef",
+                      "error": "#ba1a1a",
+                      "action-primary": "#6366F1",
+                      "primary-fixed-dim": "#c8c6c5",
+                      "on-secondary-fixed": "#0b1c30",
+                      "on-primary-fixed": "#1c1b1b",
+                      "error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-sm": "0.75rem",
+                      "stack-md": "1.5rem",
+                      "safe-margin": "1.5rem",
+                      "grid-gutter": "2rem",
+                      "container-max": "1280px",
+                      "section-gap": "8rem"
+              },
+              "fontFamily": {
+                      "label-caps": [
+                              "Geist"
+                      ],
+                      "body-sm": [
+                              "Geist"
+                      ],
+                      "display-xl-mobile": [
+                              "Geist"
+                      ],
+                      "display-xl": [
+                              "Geist"
+                      ],
+                      "body-base": [
+                              "Geist"
+                      ],
+                      "headline-lg": [
+                              "Geist"
+                      ]
+              },
+              "fontSize": {
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-sm": [
+                              "15px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-xl-mobile": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.03em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-xl": [
+                              "72px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.04em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-base": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.7",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+      </script>
+<style>
+        body { font-family: 'Geist', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface-main text-text-primary antialiased selection:bg-action-primary selection:text-white flex flex-col min-h-screen">
+<!-- TopNavBar (Shared Component) -->
+<nav class="bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-md docked full-width top-0 sticky z-50">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center px-safe-margin py-stack-sm w-full transition-all duration-300 ease-in-out">
+<div class="font-headline-lg text-headline-lg font-black tracking-tighter text-primary dark:text-on-primary">
+                STUDIO.DEV
+            </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-on-primary font-bold border-b-2 border-action-primary pb-1 font-body-base text-body-base tracking-tight hover:text-action-primary transition-colors duration-200" href="#">Work</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-body-base text-body-base tracking-tight hover:text-action-primary transition-colors duration-200" href="#">Experience</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-body-base text-body-base tracking-tight hover:text-action-primary transition-colors duration-200" href="#">About</a>
+<a class="text-secondary dark:text-on-secondary-fixed-variant font-body-base text-body-base tracking-tight hover:text-action-primary transition-colors duration-200" href="#">Contact</a>
+</div>
+<button class="bg-action-primary text-white font-body-sm text-body-sm px-6 py-3 rounded-lg hover:bg-opacity-90 transition-colors duration-200 hidden md:block">
+                Start a Project
+            </button>
+<!-- Mobile Menu Toggle (Simplified) -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow max-w-[800px] mx-auto px-safe-margin py-section-gap w-full flex flex-col gap-12">
+<!-- Back Action -->
+<div class="mb-4">
+<a class="inline-flex items-center gap-2 text-action-primary font-body-sm text-body-sm font-semibold hover:underline transition-all" href="#">
+<span class="material-symbols-outlined text-sm">arrow_back</span>
+                Torna ai progetti
+            </a>
+</div>
+<!-- Project Header -->
+<header class="flex flex-col gap-6">
+<div class="flex gap-2 flex-wrap mb-2">
+<span class="font-label-caps text-label-caps text-text-secondary">#UI/UX</span>
+<span class="font-label-caps text-label-caps text-text-secondary">#FINTECH</span>
+<span class="font-label-caps text-label-caps text-text-secondary">#MOBILEAPP</span>
+</div>
+<h1 class="font-display-xl-mobile md:font-display-xl text-text-primary max-w-2xl">
+                Redesigning the Future of Personal Banking.
+            </h1>
+<p class="font-body-base text-body-base text-text-secondary max-w-xl">
+                A comprehensive overhaul of a legacy financial institution's mobile presence, focusing on user empowerment, simplified data visualization, and accessibility.
+            </p>
+</header>
+<!-- Hero Image -->
+<figure class="w-full">
+<img alt="Project Hero Image" class="w-full h-[500px] object-cover rounded-[12px] shadow-[0_8px_30px_rgb(0,0,0,0.04)]" data-alt="A high-resolution mockup of a modern, sleek mobile banking application displayed on a tilted smartphone screen. The app features clean, minimalist financial charts in deep black and vibrant indigo accents against a crisp white background. The phone is resting on a stark, minimalist light-grey surface, emphasizing a premium, contemporary design aesthetic. Soft, diffused lighting creates gentle ambient shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnNBSeTb3MN2gVEVWBuYeKHrfwiDrpFKy6O-KYip_7aq7lrouUGKe1B8otLitybOtFMwk9LDQYp06m34QMB97JzizRor63N_WOQlkxL6cGNNNFCQbMd2nDHdUc8IyTOnQPztGvvYN5iASnQ7i_gzFRcX3Di3aaf-NljcWjtmfWZMRtsmRzX6M8yp8uG1FiwKsA8lYImtNF6uNObQMTPaaBBTsustjMA7sI6IUcUHX5RmMunVdNrYKQvnHkcyOkpBdAItNbnWAmjzY"/>
+</figure>
+<!-- Technical Report Content -->
+<article class="flex flex-col gap-8">
+<div class="flex flex-col gap-4">
+<h2 class="font-headline-lg text-headline-lg text-text-primary">The Challenge</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                    Legacy banking applications often suffer from feature bloat and complex navigation structures, making it difficult for users to perform everyday financial tasks efficiently. The primary objective was to distill complex financial data into digestible, actionable insights without sacrificing the robust functionality expected by power users.
+                </p>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                    We conducted extensive user research to identify friction points in the existing user journey, discovering that the cognitive load required to understand transaction history and account health was significantly higher than industry standards.
+                </p>
+</div>
+<!-- Inset Image -->
+<figure class="my-8">
+<img alt="Wireframing process" class="w-full md:w-5/6 mx-auto h-[400px] object-cover rounded-[12px] shadow-[0_4px_20px_rgb(0,0,0,0.03)]" data-alt="A detailed, close-up shot of digital wireframes and user journey maps laid out on a sleek, white digital canvas. The wireframes show minimalist mobile interface layouts focusing on stark typography and simple structural blocks. The overall scene is bright and airy, reflecting a professional, high-end design studio environment. The palette is predominantly soft whites, greys, and stark blacks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-mjOTCtth2MwIUNJwOy_yO-z9FDTsNzQgRQxUSve1dn-w6IiXCVOywA8wFrh1eL2LfTJDQiZJYfLCDObIZu5EopSQziZlRYc18RAixZ81PcT0JPy9Su55FajGP2zE9Gnbhix0uZJY-h3KxhuJIg7bIbtSDs3rqzR-vZcS4KPJkzdnBVBXHM7POCklKw8NK1VQ8AB-lGx_u1Y2yESHg3XYZLE9pDj7cI-Zkcg65C3eZKx4pMMFv7mX9_9RRjL02pnrKLgtnsOMl_w"/>
+<figcaption class="text-center font-label-caps text-label-caps text-text-secondary mt-4">Initial structural wireframes focusing on core user flows.</figcaption>
+</figure>
+<div class="flex flex-col gap-4">
+<h2 class="font-headline-lg text-headline-lg text-text-primary">Design System Integration</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                    A key deliverable was the creation of a scalable design system. We adopted a "Premium Minimal" approach, utilizing a stark black-and-white palette punctuated by a single vibrant accent color to guide user attention.
+                </p>
+<ul class="list-disc pl-6 font-body-base text-body-base text-on-surface-variant flex flex-col gap-2">
+<li>Implementation of a fluid typography scale for enhanced readability across devices.</li>
+<li>Development of custom iconography designed for clarity at small scale.</li>
+<li>Creation of interactive, high-fidelity prototypes to validate the new component library.</li>
+</ul>
+</div>
+<!-- Full Width Image -->
+<figure class="w-full my-8">
+<img alt="Final UI Screens" class="w-full h-[600px] object-cover rounded-[12px] shadow-[0_8px_30px_rgb(0,0,0,0.04)]" data-alt="A wide, panoramic shot showing multiple mobile interface screens arrayed in an organized grid on a light grey background. The screens showcase various features of a minimalist banking app, including transaction lists, budget graphs, and profile settings. The visual style is extremely clean, relying on generous whitespace, bold black headings, and subtle indigo buttons. The aesthetic is highly polished and editorial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwtKOUyZqsim2GLtDpCXuGBfydAZKURzEgzpQ2XJCQECr7KnuAAYbUtCiVWfyssjixn5K-XwjRJt7iXgSj3EKL6r78SJ4Z3SQlgSdMqfPxX4PLcMwAHOdx5UnLeK6qiI43lVgpc1OxSMDN-E4TPqMSjN8zTn073l6zu3T93wPC2IUi1O6PD8msfCI-dI0JYe_1VMIqtrlLumd6x8kt2-BUU_A6aoQ70eM-WKMCIEDLNRF7iLYtSX58sqE8Ncb4sDtVcAnh4Dwic8w"/>
+</figure>
+<div class="flex flex-col gap-4">
+<h2 class="font-headline-lg text-headline-lg text-text-primary">Outcome &amp; Metrics</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">
+                    The redesigned application resulted in a 40% reduction in time-to-task completion for key user flows. Customer satisfaction scores improved significantly, and the streamlined architecture paved the way for faster future feature deployments.
+                </p>
+</div>
+</article>
+<!-- Bottom Action -->
+<div class="mt-12 pt-8 border-t border-border-subtle flex justify-center">
+<button class="bg-action-primary text-white font-body-base text-body-base font-semibold px-8 py-4 rounded-[12px] hover:bg-opacity-90 hover:-translate-y-1 transition-all duration-300 shadow-[0_4px_14px_0_rgba(99,102,241,0.39)]">
+                Richiedi un progetto simile
+            </button>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container dark:bg-inverse-surface mt-auto full-width">
+<div class="max-w-[1280px] mx-auto py-section-gap px-safe-margin flex flex-col md:flex-row justify-between items-center gap-stack-md">
+<div class="font-label-caps text-label-caps text-primary dark:text-on-primary">
+                © 2024 Premium Portfolio. Crafted for performance.
+            </div>
+<div class="flex gap-6 items-center opacity-80 hover:opacity-100 transition-opacity">
+<a class="font-body-sm text-body-sm text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary hover:underline transition-all" href="#">LinkedIn</a>
+<a class="font-body-sm text-body-sm text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary hover:underline transition-all" href="#">GitHub</a>
+<a class="font-body-sm text-body-sm text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary hover:underline transition-all" href="#">Email</a>
+<a class="font-body-sm text-body-sm text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary hover:underline transition-all" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+</body></html>
