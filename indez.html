@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FSL - Premium Minimal Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#cac6c4",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "surface-bright": "#fdf8f8",
+                        "surface-container": "#f1edec",
+                        "tertiary-fixed": "#e6e2df",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "inverse-surface": "#313030",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "surface": "#fdf8f8",
+                        "secondary-container": "#d0e1fb",
+                        "primary": "#000000",
+                        "on-surface": "#1c1b1b",
+                        "surface-dim": "#ddd9d8",
+                        "surface-main": "#FAFAFA",
+                        "inverse-primary": "#c8c6c5",
+                        "primary-container": "#1c1b1b",
+                        "surface-container-highest": "#e5e2e1",
+                        "primary-fixed": "#e5e2e1",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "on-secondary-container": "#54647a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "surface-container-high": "#ebe7e6",
+                        "on-primary-fixed-variant": "#474746",
+                        "text-primary": "#1A1A1A",
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "on-surface-variant": "#444748",
+                        "on-primary-container": "#858383",
+                        "border-subtle": "rgba(0, 0, 0, 0.05)",
+                        "outline-variant": "#c4c7c7",
+                        "background": "#fdf8f8",
+                        "tertiary": "#000000",
+                        "text-secondary": "#64748B",
+                        "tertiary-container": "#1c1b1a",
+                        "secondary": "#505f76",
+                        "on-tertiary-container": "#868382",
+                        "surface-container-low": "#f7f3f2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#5f5e5e",
+                        "outline": "#747878",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f4f0ef",
+                        "error": "#ba1a1a",
+                        "action-primary": "#6366F1",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-secondary-fixed": "#0b1c30",
+                        "on-primary-fixed": "#1c1b1b",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "0.75rem",
+                        "stack-md": "1.5rem",
+                        "safe-margin": "1.5rem",
+                        "grid-gutter": "2rem",
+                        "container-max": "1280px",
+                        "section-gap": "8rem"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Geist"],
+                        "body-sm": ["Geist"],
+                        "display-xl-mobile": ["Geist"],
+                        "display-xl": ["Geist"],
+                        "body-base": ["Geist"],
+                        "headline-lg": ["Geist"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-sm": ["15px", { "lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "display-xl-mobile": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+                        "display-xl": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "body-base": ["18px", { "lineHeight": "1.7", "letterSpacing": "0em", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Geist', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-surface-main text-text-primary antialiased selection:bg-action-primary selection:text-white">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-md full-width top-0 sticky z-50 bg-transparent transition-all duration-300 ease-in-out">
+<div class="max-w-[1280px] mx-auto flex justify-between items-center px-safe-margin py-stack-sm w-full">
+<div class="font-headline-lg text-headline-lg font-black tracking-tighter text-primary dark:text-on-primary">STUDIO.DEV</div>
+<ul class="hidden md:flex gap-stack-md font-body-base text-body-base tracking-tight items-center">
+<li><a class="text-primary dark:text-on-primary font-bold border-b-2 border-action-primary pb-1 hover:text-action-primary transition-colors duration-200" href="#">Work</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary transition-colors duration-200" href="#">Experience</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary transition-colors duration-200" href="#">About</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary transition-colors duration-200" href="#">Contact</a></li>
+</ul>
+<button class="hidden md:inline-flex bg-action-primary text-white px-6 py-3 rounded-full font-label-caps text-label-caps hover:bg-opacity-90 transition-all duration-200 ease-in-out">
+                Start a Project
+            </button>
+<!-- Mobile Menu Icon (Visual Only) -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="max-w-[1280px] mx-auto px-safe-margin py-section-gap flex flex-col items-start md:items-center md:text-center mt-12 md:mt-24">
+<h1 class="font-display-xl-mobile text-display-xl-mobile md:font-display-xl md:text-display-xl text-primary max-w-5xl leading-tight">
+                FSL - Informatico &amp; Sviluppatore
+            </h1>
+<p class="mt-stack-md font-body-base text-body-base text-text-secondary max-w-2xl">
+                Crafting robust digital architectures and premium user interfaces. Specializing in highly performant, scalable solutions with an uncompromising attention to detail and modern aesthetic principles.
+            </p>
+</section>
+<!-- Projects Grid -->
+<section class="max-w-[1280px] mx-auto px-safe-margin pb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter">
+<!-- Project Card 1 -->
+<article class="md:col-span-4 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl bg-surface-container aspect-[4/3] mb-stack-md shadow-[0_4px_12px_rgba(0,0,0,0.03)] group-hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] transition-all duration-300 ease-out transform group-hover:-translate-y-2">
+<img alt="E-Commerce Platform Interface" class="w-full h-full object-cover" data-alt="A sleek, modern e-commerce dashboard displayed on a high-resolution monitor in a bright, minimalist studio. The interface features a clean, light-mode aesthetic with crisp white backgrounds, subtle grey lines, and vibrant indigo accent buttons. Soft, diffused natural light illuminates the desk, emphasizing the premium quality of the digital design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCKwFmoI5Mlmt5TsRuzND8amW9MHVq3D_AiwsZ_X5qcsq9KSRZXd9_Fzc_bm98tlEDv2UZa1x8ggcplWwPmTSHxkbh6qqUdth5BBLMQGeQaX49p5bNMFhaGUVLR7Yp8tfutUfavh9i6KFVJ2pA1aq3M7amo1VyIXRzzxfLo4fUVprJjTHWtvJETBzYlM92d1L5OGcawY_A9K60eCUBcq33xu3Yp4KUfsWXDP1YDFDNZMrmsvZEB2LlgLwIauKtHrJWKQOyE9PG4v0"/>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-3">Enterprise E-Commerce</h3>
+<div class="flex flex-wrap gap-3">
+<span class="font-label-caps text-label-caps text-action-primary">#HTML</span>
+<span class="font-label-caps text-label-caps text-action-primary">#React</span>
+<span class="font-label-caps text-label-caps text-action-primary">#TypeScript</span>
+</div>
+</article>
+<!-- Project Card 2 -->
+<article class="md:col-span-4 group cursor-pointer mt-8 md:mt-0">
+<div class="relative overflow-hidden rounded-xl bg-surface-container aspect-[4/3] mb-stack-md shadow-[0_4px_12px_rgba(0,0,0,0.03)] group-hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] transition-all duration-300 ease-out transform group-hover:-translate-y-2">
+<img alt="Fintech Data Visualization" class="w-full h-full object-cover" data-alt="A sophisticated mobile application interface showcasing a financial tech layout, floating seamlessly against a soft off-white background. The design is highly precise, utilizing a monochromatic palette of deep blacks and pristine whites, highlighted by electric indigo typography. The ambient lighting creates a soft drop shadow, giving the UI elements a tactile, elevated feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEDj_Gc1fhiyhy5uOSn5ODGiI9E2Hn1uMIYIYJYhpOA1CDr9jLS3WQ-GlZSqH3FcQx9f_99d7HwftWC7VFM9FlYmrBn99MtDBih-yjm35_cwRJ7UE_kFy-JXw1LgpazlB-bfLDSyx_eXTVRUjqcAxgbw4-CnTFRVqwLLbvIZGIQQweQLQWLfDSWVnUZjW7hODsZx_tPBw1UweetHpATUvWKUFp9jnMz-4g0ozui0sklltUPJ8LxMY7_Ulj-cWVVRKdMcNvSgUJq-M"/>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-3">FinTech Analytics</h3>
+<div class="flex flex-wrap gap-3">
+<span class="font-label-caps text-label-caps text-action-primary">#Java</span>
+<span class="font-label-caps text-label-caps text-action-primary">#Spring</span>
+<span class="font-label-caps text-label-caps text-action-primary">#SQL</span>
+</div>
+</article>
+<!-- Project Card 3 -->
+<article class="md:col-span-4 group cursor-pointer mt-8 md:mt-0">
+<div class="relative overflow-hidden rounded-xl bg-surface-container aspect-[4/3] mb-stack-md shadow-[0_4px_12px_rgba(0,0,0,0.03)] group-hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] transition-all duration-300 ease-out transform group-hover:-translate-y-2">
+<img alt="Backend System Architecture" class="w-full h-full object-cover" data-alt="An abstract visualization of robust backend architecture, represented by glowing, interconnected geometric nodes in a pristine, light-filled environment. The composition is clean and breathable, heavily relying on white space and subtle grey structural elements, with strategic flashes of indigo representing data flow. The mood is professional, secure, and cutting-edge." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXD_iWHy8piIg6m7yqg5wqmJenEApwU3TGKNmSl-m7EmYctF42-tuiGTu2eMWnFNVTwdiej-usIQtORa8X-SnOztuUE8U5veachcQGij-tXgvph3GU14FyvgnCuVeZ_oJTTgX1T4VRcHneeVTC7cjK-TU10p1mDYHnqKldWq8ncfo764-NK4Fi0t3DlvkgGjn9xsEp5qjHVSL_gLxEw6_PyhqVnijbTl-hgyYm8cHbXihYrZf4c19jOXFFJCutLlROz2R8aPYZiBw"/>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-3">Cloud Infrastructure</h3>
+<div class="flex flex-wrap gap-3">
+<span class="font-label-caps text-label-caps text-action-primary">#AWS</span>
+<span class="font-label-caps text-label-caps text-action-primary">#Docker</span>
+<span class="font-label-caps text-label-caps text-action-primary">#Python</span>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-inverse-surface full-width">
+<div class="max-w-[1280px] mx-auto py-section-gap px-safe-margin flex flex-col md:flex-row justify-between items-center gap-stack-md opacity-80 hover:opacity-100 transition-opacity">
+<div class="font-label-caps text-label-caps text-primary dark:text-on-primary">
+                STUDIO.DEV
+            </div>
+<p class="font-body-sm text-body-sm text-primary dark:text-on-primary text-center md:text-left">
+                © 2024 Premium Portfolio. Crafted for performance.
+            </p>
+<ul class="flex gap-6 font-body-sm text-body-sm">
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary underline transition-all" href="#">LinkedIn</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary underline transition-all" href="#">GitHub</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary underline transition-all" href="#">Email</a></li>
+<li><a class="text-secondary dark:text-on-secondary-fixed-variant hover:text-action-primary underline transition-all" href="#">Twitter</a></li>
+</ul>
+</div>
+</footer>
+</body></html>
